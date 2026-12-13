@@ -10,6 +10,11 @@ const App = () => {
     //     return "I am muhammad ishaque"
     // }
     let varble =  <p>this is addition of two number {2+3}</p>
+    const user ={
+     username: "Muhammad Ishaque",
+     age: 20,
+     city: "Karachi"
+    }
   return (
     <div>
         {/* <h2>Welcome to {name} <br /> {getName() } My App</h2>
@@ -24,8 +29,11 @@ const App = () => {
      {/* {varble} */}
      {/* <Header title ="ishaque"/>
      <Header title ={varble} /> */}
-     {React.createElement('h1',{className:"heading",style:{backgroundColor:"red",}},'this is react element')}
-     
+     {/* {React.createElement('h1',{className:"heading",style:{backgroundColor:"red",}},'this is react element')}
+     */}
+     <p>{user.username}</p>
+     <br />
+     <p>{user.username}</p>
     </div>
   )
 }
