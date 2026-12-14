@@ -1,0 +1,143 @@
+
+[
+  {
+    "question": "Which language runs in a web browser?",
+    "options": ["Java", "C", "Python", "JavaScript"],
+    "answer": "JavaScript"
+  },
+  {
+    "question": "What does CSS stand for?",
+    "options": [
+      "Central Style Sheets",
+      "Cascading Style Sheets",
+      "Cascading Simple Sheets",
+      "Cars SUVs Sailboats"
+    ],
+    "answer": "Cascading Style Sheets"
+  },
+  {
+    "question": "What year was JavaScript launched?",
+    "options": ["1996", "1995", "1994", "1997"],
+    "answer": "1995"
+  },
+  {
+    "question": "What does HTML stand for?",
+    "options": [
+      "Hyper Text Markup Language",
+      "High Text Machine Language",
+      "Hyper Transfer Markup Language",
+      "Home Tool Markup Language"
+    ],
+    "answer": "Hyper Text Markup Language"
+  },
+  {
+    "question": "Which HTML tag is used to create a hyperlink?",
+    "options": ["<link>", "<a>", "<href>", "<url>"],
+    "answer": "<a>"
+  },
+  {
+    "question": "Which CSS property changes text color?",
+    "options": ["background", "font-style", "color", "text-color"],
+    "answer": "color"
+  },
+  {
+    "question": "Which CSS layout system is one-dimensional?",
+    "options": ["Grid", "Flexbox", "Float", "Position"],
+    "answer": "Flexbox"
+  },
+  {
+    "question": "Which symbol is used for an ID selector in CSS?",
+    "options": [".", "#", "*", "&"],
+    "answer": "#"
+  },
+  {
+    "question": "Which keyword declares a block-scoped variable in JavaScript?",
+    "options": ["var", "let", "define", "static"],
+    "answer": "let"
+  },
+  {
+    "question": "Which method converts JSON text into a JavaScript object?",
+    "options": [
+      "JSON.stringify()",
+      "JSON.parse()",
+      "JSON.convert()",
+      "JSON.object()"
+    ],
+    "answer": "JSON.parse()"
+  },
+  {
+    "question": "Which operator checks both value and type in JavaScript?",
+    "options": ["==", "=", "===", "!="],
+    "answer": "==="
+  },
+  {
+    "question": "Which method adds an element to the end of an array?",
+    "options": ["push()", "pop()", "shift()", "slice()"],
+    "answer": "push()"
+  },
+  {
+    "question": "What does DOM stand for?",
+    "options": [
+      "Document Object Model",
+      "Data Object Management",
+      "Digital Ordinance Model",
+      "Document Oriented Method"
+    ],
+    "answer": "Document Object Model"
+  },
+  {
+    "question": "Which React hook manages component state?",
+    "options": ["useEffect", "useState", "useRef", "useMemo"],
+    "answer": "useState"
+  },
+  {
+    "question": "What is JSX?",
+    "options": [
+      "A JavaScript syntax extension",
+      "A CSS framework",
+      "A database",
+      "A programming language"
+    ],
+    "answer": "A JavaScript syntax extension"
+  },
+  {
+    "question": "What does API stand for?",
+    "options": [
+      "Application Programming Interface",
+      "Advanced Program Integration",
+      "Application Process Internet",
+      "Automated Programming Instruction"
+    ],
+    "answer": "Application Programming Interface"
+  },
+  {
+    "question": "Which command initializes a new Node.js project?",
+    "options": [
+      "npm start",
+      "npm install",
+      "npm init",
+      "node create"
+    ],
+    "answer": "npm init"
+  },
+  {
+    "question": "Which framework is commonly used with Node.js to build APIs?",
+    "options": ["Django", "Express.js", "Laravel", "Flask"],
+    "answer": "Express.js"
+  },
+  {
+    "question": "Which database is commonly used in the MERN stack?",
+    "options": ["MySQL", "MongoDB", "PostgreSQL", "SQLite"],
+    "answer": "MongoDB"
+  },
+  {
+    "question": "What does MERN stand for?",
+    "options": [
+      "MongoDB, Express, React, Node.js",
+      "MySQL, Express, Redux, Next.js",
+      "MongoDB, Ember, React, Nest.js",
+      "MariaDB, Express, React, Node.js"
+    ],
+    "answer": "MongoDB, Express, React, Node.js"
+  }
+]
